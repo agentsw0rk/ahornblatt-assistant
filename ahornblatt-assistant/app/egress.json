@@ -1,0 +1,22 @@
+[
+  {
+    "any_port": false,
+    "from_env": "AHORNBLATT_STUDIO_URL",
+    "host": null,
+    "phase": "run",
+    "pointer": "/mcp_servers/studio/url",
+    "port": null,
+    "purpose": "MCP server studio",
+    "scheme": null
+  },
+  {
+    "any_port": false,
+    "from_env": null,
+    "host": "api.anthropic.com",
+    "phase": "run",
+    "pointer": "/model/allowed/0, /model/allowed/1, /model/allowed/10, /model/allowed/11, /model/allowed/12, /model/allowed/2, /model/allowed/3, /model/allowed/4, /model/allowed/5, /model/allowed/6, /model/allowed/7, /model/allowed/8, /model/allowed/9, /model/provider",
+    "port": 443,
+    "purpose": "model (anthropic)",
+    "scheme": "https"
+  }
+]
